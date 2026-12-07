@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Architectural reconstruction, source catalogue and epigraphic edition of the bouleuterion at Miletos.">
+  <meta name="theme-color" content="#f6f7f5">
+  <title>Miletos · Bouleuterion</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.bundle.js"></script>
+</head>
+<body>
+  <a class="skip" href="#reading-panel">Skip to the evidence and text</a>
+  <header class="topbar">
+    <div class="identity"><h1>Miletos <span>Bouleuterion</span></h1><p>Architectural reconstruction and catalogue</p></div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button data-tab="explore" aria-current="page">Explore</button>
+      <button data-tab="sources">Sources</button>
+      <button data-tab="method">Method &amp; paradata</button>
+    </nav>
+    <button id="share" class="quiet" title="Copy a link to this view">Share view</button>
+  </header>
+  <main class="workspace">
+    <section class="viewer" aria-label="Interactive reconstruction">
+      <div class="toolbar">
+        <div class="segmented" role="group" aria-label="Architectural view">
+          <button data-view="cutaway" aria-pressed="true">Cutaway</button><button data-view="exterior" aria-pressed="false">Exterior</button><button data-view="plan" aria-pressed="false">Plan</button>
+        </div>
+        <label class="style-control">Colour <select id="style"><option value="material">Material</option><option value="evidence">Evidence</option><option value="clay">Clay</option></select></label>
+        <button id="roof-toggle" aria-pressed="false" class="quiet">Show roofs</button>
+        <button id="walk-toggle" class="quiet" aria-pressed="false" disabled>Walk</button>
+        <button id="context-toggle" class="quiet" aria-pressed="false" disabled>Context</button>
+        <button id="lighting" class="quiet" popovertarget="light-popover" disabled>Lighting</button>
+        <button id="measure-main" class="quiet" aria-pressed="false" disabled>Measure</button>
+        <button id="reset" class="quiet" title="Reset camera and view (H)">Reset</button>
+        <div id="light-popover" popover aria-label="Model lighting">
+          <label class="light-row">Light <select id="light-mode"><option value="solar">Sun and sky</option><option value="raking">Raking light</option></select></label>
+          <div id="solar-fields">
+            <label class="light-row">Month <select id="light-month"></select></label>
+            <label class="range-label" for="light-hour">Local solar time <output id="hour-value"></output><input id="light-hour" type="range" min="0" max="23.75" step=".25"></label>
+            <div class="light-presets"><button data-hour="8">08:00</button><button data-hour="12">12:00</button><button data-hour="16">16:00</button><button data-hour="19">19:00</button></div>
+          </div>
+          <div id="raking-fields" hidden><label class="range-label" for="light-rake">Azimuth <output id="rake-value"></output><input id="light-rake" type="range" min="0" max="359" step="1"></label></div>
+          <p id="solar-info" class="small"></p>
+        </div>
+      </div>
+      <div id="stage">
+        <div id="webgl" tabindex="0" role="img" aria-label="Interactive architectural reconstruction. Drag to orbit, scroll to zoom, right-drag to pan. Arrow keys orbit; plus and minus zoom. Text descriptions and source plans are available in the reading panel."></div>
+        <div id="loading" role="status"><span class="loader"></span>Building the architecture…</div>
+        <div id="webgl-error" hidden><h2>The 3D view could not start</h2><p id="error-detail">WebGL is unavailable. Try a browser with hardware acceleration enabled.</p><p>The source drawings, element descriptions and downloads remain available.</p><button data-tab="sources">Read the sources</button></div>
+        <div class="stage-heading"><p id="view-caption">Reconstruction · roofs removed</p><span id="phase-caption">Hall and court, with the monument foundation</span></div>
+        <div id="model-labels" hidden><button data-select="seats-lower" data-anchor="-16,7,0">Council hall</button><button data-select="court-order" data-anchor="12,1,1">Courtyard</button><button data-select="propylon-order" data-anchor="32,8,0">Propylon</button></div>
+        <div id="evidence-legend" hidden><strong>Evidence</strong><span><i style="--swatch:#2c7fb8"></i>II Recorded</span><span><i style="--swatch:#41b6c4"></i>III Derived</span><span><i style="--swatch:#a1dab4"></i>IV Restored</span><span><i style="--swatch:#ffffcc"></i>V Conjectural</span></div>
+        <div id="inscription-markers" hidden aria-label="Inscription locations"></div>
+        <div id="context-labels" hidden></div>
+        <div class="orientation" aria-label="Approximate geographic north from Knackfuss’s plan"><span>N</span><div id="compass-needle"></div></div>
+        <div id="map-scale" class="map-scale" hidden><span id="scale-value"></span><i id="scale-bar"></i><small id="scale-reference"></small></div>
+        <div id="walk-stops" hidden aria-label="Walk starting points"><button data-walk-stop="street">Street</button><button data-walk-stop="court">Court</button><button data-walk-stop="stoa">North stoa</button><button data-walk-stop="hall">Hall</button><button data-walk-stop="seating">Seating</button></div>
+        <div id="walk-pad" hidden aria-label="Walk directions"><button data-walk-key="KeyW">Forward</button><button data-walk-key="KeyA">Left</button><button data-walk-key="KeyS">Back</button><button data-walk-key="KeyD">Right</button></div>
+        <div id="hover-photo" class="hover-photo" hidden aria-hidden="true"><img src="assets/hall-cornice-photos.webp" alt="" loading="lazy"><span></span></div>
+        <div class="stage-bottom"><span id="interaction-help">Drag to orbit · scroll to zoom · select a part</span><button id="fullscreen" class="quiet">Full screen</button></div>
+        <div id="measure-result" hidden><span id="measure-text" role="status"></span><button id="clear-measure-stage" class="quiet" hidden>Clear</button></div>
+      </div>
+      <div class="viewbar" aria-label="Saved views"><span>Detail views</span><button data-camera="overview">Overview</button><button data-camera="hall">Seating</button><button data-camera="propylon">Entrance</button><button data-camera="cornice">Cornice</button><button data-camera="capital">Capital</button><button data-camera="interior">Inside</button><button id="snapshot" class="quiet">Save image</button></div>
+      <div class="viewer-foot"><span>Based on Knackfuss, <i>Milet</i> I.2 (1908)</span><span>Working model <span id="version">0.1</span> · metres</span></div>
+    </section>
+    <aside id="reading-panel" class="reading-panel" aria-label="Evidence and interpretation">
+      <div class="panel-tabs" id="explore-tabs" role="group" aria-label="Explore tools"><button data-panel="guide" aria-pressed="true">Guide</button><button data-panel="elements" aria-pressed="false">Elements</button><button data-panel="inscriptions" aria-pressed="false">Inscriptions</button><button data-panel="layers" aria-pressed="false">Layers</button></div>
+      <div id="panel-content" class="panel-content" tabindex="-1"></div>
+    </aside>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="image-dialog" aria-labelledby="dialog-title"><div class="dialog-bar"><h2 id="dialog-title">Source drawing</h2><button id="close-image">Close</button></div><div class="image-scroll"><img id="dialog-image" src="assets/fig53_complex.webp" alt="Knackfuss’s restored plan of the complex."></div><p id="dialog-caption"></p><a id="dialog-source" href="https://archive.org/details/miletergebnissed12staa" target="_blank" rel="noopener">Original and rights record</a></dialog>
+  <dialog id="text-reader" aria-labelledby="reader-title">
+    <header class="reader-header">
+      <div><p id="reader-ref"></p><h2 id="reader-title"></h2></div>
+      <button id="close-reader" autofocus>Close</button>
+    </header>
+    <div class="reader-bar">
+      <div class="segmented" role="group" aria-label="Reader layout">
+        <button data-reader-view="parallel" aria-pressed="true">Parallel</button>
+        <button data-reader-view="edition" aria-pressed="false">Greek edition</button>
+        <button data-reader-view="translation" aria-pressed="false">English</button>
+      </div>
+      <div id="reader-links"></div>
+    </div>
+    <div id="reader-content"></div>
+  </dialog>
+  <noscript><div class="noscript"><h2>Explore the sources without JavaScript</h2><p>The interactive reconstruction uses JavaScript and WebGL. You can still read <a href="assets/Knackfuss_1908.pdf">Knackfuss’s volume</a>, view the <a href="assets/fig53_complex.webp">restored plan</a>, and download the <a href="data/model.json">model’s evidence record</a>.</p><img src="assets/fig53_complex.webp" alt="Knackfuss’s restored plan of the complex."></div></noscript>
+</body>
+</html>

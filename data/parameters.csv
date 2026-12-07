@@ -1,0 +1,37 @@
+id,value,unit,source,locator,grade,note
+complex_length,55.9,m,K1908,p. 26; p. 56; fig. 53,II,24.285 + 31.62 = 55.905 m; rounded to catalogue convention 55.90 m.
+complex_width,34.84,m,K1908,p. 26; p. 56; fig. 53,II,Exterior north–south extent.
+hall_depth,24.285,m,K1908,p. 26; pl. IV,II,Printed 24.285; catalogue rounds to 24.28. Court uses 31.62 m; total model length is 55.905 m.
+court_depth,31.62,m,K1908,p. 56; fig. 53,II,Hall and court share the full width.
+hall_inner_width,32.72,m,K1908,p. 39,II,Used to derive lower wall thickness of 1.06 m.
+seating_rows,18,rows,K1908,p. 39; pl. IV,IV,Restituted count; p. 37 records nine rows plus support of the next. Not eighteen surviving rows.
+seating_tread,0.65,m,K1908,p. 39,II,Horizontal module.
+seating_rise,0.34,m,K1908,p. 39,III,"Mean seat-to-seat rise; physical seat height around .38 m, foot recess .045 m."
+orchestra_rim_radius,3.5,m,K1908,pl. IV; p. 35,II,"Published circular outline, used for the original layout."
+prestep_radius,3.97,m,K1908,p. 39; pl. IV,II,Diameter 7.94 m at the front of the prestep.
+prestep_depth,0.56,m,K1908,p. 39,II,First seat front at radius 4.53 m.
+seating_front_offset,1.665,m,K1908,pl. IV,III,Early restored parodos termination east of the orchestra centre; do not confuse with the 3.00 m baseline to the corridor threshold in the description of the later state on p. 35.
+first_seat_top,0.725,m,K1908,p. 39,III,.34 prestep + .045 recess + .34 first rise.
+last_seat_top,6.505,m,K1908,p. 39,III,19 × .34 + .045.
+stair_width,0.7,m,K1908,p. 35,II,Four accesses: two radial and two along the parodos walls; three unequal seating wedges.
+lower_storey,6.537,m,K1908,pp. 38–39,III,Knackfuss’s reasoned height reconstruction from courses and seating; not a surviving elevation.
+upper_order_height,5.155,m,K1908,p. 45; fig. 27,III,Published range 5.15–5.16 m from the surviving corner-pier blocks.
+engaged_diameter,0.75,m,K1908,p. 45,II,Upper diameter about .60 m; 20 Doric flutes schematised.
+architrave_height,0.49,m,K1908,p. 45; fig. 28,II,Main hall order.
+frieze_height,0.527,m,K1908,p. 47; fig. 30,II,"40 triglyphs on long sides, 28 on short sides, per p. 45."
+dentil_course,0.255,m,K1908,p. 47; fig. 31,II,"Dentils .162 high, .098–.100 wide, gaps .065–.068."
+dentil_width,0.099,m,K1908,p. 47,II,0.1655 m repetition used in the model.
+dentil_gap,0.0665,m,K1908,p. 47,II,"Not coordinated with the triglyph rhythm, as observed in the source."
+roof_rise,3.4692857142857143,m,K1908,p. 48; fig. 40,III,Rise at the reference wall span. The 2:7 slope continues out to the eaves.
+lion_spacing,0.885,m,K1908,p. 48; fig. 34,II,Observed range .88–.89 m. Heads and vegetal carving are schematic.
+court_column_offset,5.53,m,K1908,fig. 53; pp. 56–57,III,From exterior boundary; clear rear-wall-to-column-centre span 4.895 m.
+court_column_height,3.9,m,K1908,p. 73,IV,Knackfuss’s proportional restitution: 6.5 lower diameters of .60 m. Not an extant complete order.
+propylon_width,10.89,m,K1908,p. 61 fig. 55; p. 63; pl. X,II,"Width of the lowest step, not the column-axis span. Four columns at 2.74 m centres; the side walls stop before the prostyle columns."
+propylon_column_height,6.972,m,K1908,p. 67; pls. X–XI,III,Published height reconstructed from the measured members.
+propylon_diameter,0.754,m,K1908,p. 66,II,"Shaft lower diameter; capital carving is schematic, not a scan."
+propylon_interaxis,2.74,m,K1908,p. 62; fig. 55; Perseus cross-check,II,Four prostyle columns.
+propylon_projection,5.605,m,K1908,p. 61 fig. 55; p. 62,II,Lowest-step projection beyond the east boundary. Front column line is inset by two .37 m treads plus .595 m to the column axis.
+propylon_steps_total,0.865,m,K1908,p. 62; fig. 55,II,Three rises: .305 + .28 + .28 m; .37 m treads.
+monument_width,9.5,m,K1908,p. 73; fig. 79,II,Foundation extent across the court.
+monument_depth,7.25,m,K1908,p. 73; fig. 79,II,Foundation depth along the complex axis.
+monument_offset,7.5,m,K1908,p. 73,II,Approximate distance in front of the hall. Superstructure and interpretation disputed.

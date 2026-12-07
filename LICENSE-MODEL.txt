@@ -1,0 +1,17 @@
+New model geometry and paradata: Creative Commons Attribution 4.0 International
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+Scope: the newly generated Miletos geometry, element records, parameter table
+and original explanatory text in this release. The attribution should name
+“Miletos, Bouleuterion. Architectural reconstruction and catalogue”, its version
+and date, link to the release where available, acknowledge modifications, and
+retain the underlying Knackfuss references and per-element qualifications.
+
+Source materials retain the terms in CREDITS.md. Knackfuss’s original historical
+drawings and photographs are public domain. The map of the Miletus Excavation
+and its registered derivative carry CC BY-NC-SA 4.0. Three.js and the viewer
+code carry MIT. The fonts carry the SIL Open Font Licence.
+See CREDITS.md for individual files, provenance and changes.
+
+Preserve the source-based reconstruction credit and the evidence grades with redistributed copies.

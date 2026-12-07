@@ -1,0 +1,558 @@
+{
+  "title": "Miletos · Bouleuterion",
+  "version": "0.3.0",
+  "date": "2026-12-07",
+  "scope": "Public static website only. Local research archive excluded.",
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "CREDITS.md",
+      "bytes": 9101,
+      "sha256": "7ddb177cd35ae7b18078e65d88ebff7e6c99ce206b99997e93dc0ed6e0a2fc06"
+    },
+    {
+      "path": "LICENSE-CODE.txt",
+      "bytes": 1408,
+      "sha256": "726f1098948a92055410e14477d451f989671e73c9f965a877585415f3abbd16"
+    },
+    {
+      "path": "LICENSE-MODEL.txt",
+      "bytes": 1058,
+      "sha256": "28a7f2f7f74cc09a9158a567fa7f984a90244211ada38323d9b767635e508611"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4405,
+      "sha256": "591dbafe79ec4d1db5f21b8fd574565eaf0837c63ab81edbf2efd19e5839c66c"
+    },
+    {
+      "path": "app.bundle.js",
+      "bytes": 4521464,
+      "sha256": "ba49e83f4336bebdf3b235584eb88e74f68d931f092c59cf12e2966bfd995411"
+    },
+    {
+      "path": "app.js",
+      "bytes": 62251,
+      "sha256": "53406cbad20191f625bf6f270f591a6b80a38f21b549ef77755af44d7de53138"
+    },
+    {
+      "path": "assets/Knackfuss_1908.pdf",
+      "bytes": 18208709,
+      "sha256": "a09c8c6efa71be36e16b3817d9bc23243320a27817eb4602f35194a8f9ff586c"
+    },
+    {
+      "path": "assets/Miletos_bouleuterion.glb",
+      "bytes": 28202920,
+      "sha256": "0e3fd988415ceecc9f5417b524dbbc7f2c835fa50cde3bd95886d0e5b7cf8f49"
+    },
+    {
+      "path": "assets/anaximandros-base.webp",
+      "bytes": 99118,
+      "sha256": "83339315624d03d84ab8323946ea05f973035a69fc2206219453f0e000adeb51"
+    },
+    {
+      "path": "assets/apollonios-edition.webp",
+      "bytes": 82050,
+      "sha256": "4d8aa400b45c5c7fa3d3d68599551cc1db0ad137ad0f6c19e8f6107901de960f"
+    },
+    {
+      "path": "assets/augustus-fragment.webp",
+      "bytes": 69490,
+      "sha256": "2bbe8717afe958a884902cb34856a9c4274258c0981ba2748e46a8808a804216"
+    },
+    {
+      "path": "assets/bequests-arrangement.webp",
+      "bytes": 56396,
+      "sha256": "bc004518759a513d8e27006a5944a002b65b1c42fc47f59c2e9042a333c9685d"
+    },
+    {
+      "path": "assets/bequests-capital.webp",
+      "bytes": 35954,
+      "sha256": "9d5280da53a66cf40eddaa042f166d3946b85961edcc3604c565b406367b0b8c"
+    },
+    {
+      "path": "assets/city-plan-registered.webp",
+      "bytes": 201322,
+      "sha256": "6fbd313dd7c8d3fc8561c4115329afa4a1f26dccf3edcbbb641e30d86277419c"
+    },
+    {
+      "path": "assets/city-plan.webp",
+      "bytes": 402768,
+      "sha256": "60b3fea0333dd2d6a8c29aede98a3631a3c548ed6097a3141466e9dd1add7748"
+    },
+    {
+      "path": "assets/doric-fragments.webp",
+      "bytes": 87244,
+      "sha256": "246de9cacc95b0f8f7eadeaeb57bbdbc9291938862d6c0310755db70a94c882a"
+    },
+    {
+      "path": "assets/edict-edition.webp",
+      "bytes": 54336,
+      "sha256": "610551ad5826a1ca46180390908ceb66e9966248ed306db1794162e97638ccd9"
+    },
+    {
+      "path": "assets/edition/100.webp",
+      "bytes": 129166,
+      "sha256": "d5f1e8e491ff1c79ff2833042d7bea45206f22d58d2dced51d3eb138bc09e3c1"
+    },
+    {
+      "path": "assets/edition/101.webp",
+      "bytes": 66944,
+      "sha256": "705928d20dadf10ad9d93dd79275073f9faac947373c105fbe114d87b980b4f9"
+    },
+    {
+      "path": "assets/edition/102.webp",
+      "bytes": 39640,
+      "sha256": "275a05e6297231c3aed72a188b9604d15bb1f3478e86da78541ac8bd21198e20"
+    },
+    {
+      "path": "assets/edition/103.webp",
+      "bytes": 130516,
+      "sha256": "6f0f3022cf91c4083129489c31cebaae315490a19388719b6e71387d14e99c17"
+    },
+    {
+      "path": "assets/edition/104.webp",
+      "bytes": 163090,
+      "sha256": "8a5a28161b9547b89126a4e9885562947c347f53f06fc6f7e209c079249cd92c"
+    },
+    {
+      "path": "assets/edition/105.webp",
+      "bytes": 57546,
+      "sha256": "035733cba7ed562f8dcf70a73d785badb7e3e0e2b0a545fdfbe3c42e0fe2d5bd"
+    },
+    {
+      "path": "assets/edition/106.webp",
+      "bytes": 94350,
+      "sha256": "8fb12f8826bea1dc19bb316c98961991021123ac9cf627e619735a5f2f9aa927"
+    },
+    {
+      "path": "assets/edition/107.webp",
+      "bytes": 98810,
+      "sha256": "2de4dc17b36daa42a322094c2c3f5a18b57ef3b25a4c7a00d20c6170479ee9e0"
+    },
+    {
+      "path": "assets/edition/108.webp",
+      "bytes": 164676,
+      "sha256": "7469d5abec98f4ae9273f53be92df0418cd9b55bb1e55ff0b2f54a57f4050eb2"
+    },
+    {
+      "path": "assets/edition/109.webp",
+      "bytes": 105776,
+      "sha256": "f2ea60603157f95b21f9c0cb949efd91c89691070ea9feaa604eaaa828ff47e1"
+    },
+    {
+      "path": "assets/edition/110.webp",
+      "bytes": 96178,
+      "sha256": "6943eab6f12919bae9040b97e95a502c70c4e18d407af6453f48ca49499f1a32"
+    },
+    {
+      "path": "assets/edition/111.webp",
+      "bytes": 89224,
+      "sha256": "20f25b988a0863c8a576513411e7934a8a392d7476e5eebc682e8fd1673988a0"
+    },
+    {
+      "path": "assets/edition/112.webp",
+      "bytes": 74932,
+      "sha256": "c05f1b785c0ae6445fac3c2e02670fb9dd4e2cabd3c59457787b76acce5e1c3e"
+    },
+    {
+      "path": "assets/edition/113.webp",
+      "bytes": 62076,
+      "sha256": "29b280cc92a25c926498509346abc4a967efcebf2d42cc4ea4de6b5e184e341f"
+    },
+    {
+      "path": "assets/edition/114.webp",
+      "bytes": 69258,
+      "sha256": "c77a8682b69f01c590441a7d5eea2f5bb504361b1b94eaadb6e31000f90226a1"
+    },
+    {
+      "path": "assets/edition/86.webp",
+      "bytes": 108494,
+      "sha256": "67b47c8fcfd28015e9bab59e5ae2fd92a16669f96fd0f456510e5f662c5d51e7"
+    },
+    {
+      "path": "assets/edition/87.webp",
+      "bytes": 96610,
+      "sha256": "f88ba64ae87f822f372193723d55fdc051c323885dcf3fbad619aba63ed9e5a5"
+    },
+    {
+      "path": "assets/edition/89.webp",
+      "bytes": 177964,
+      "sha256": "362cbeab3388bcafa6dda798ad59378e4cb18fef147476353d8bf2c3b0bb6adc"
+    },
+    {
+      "path": "assets/edition/92.webp",
+      "bytes": 86600,
+      "sha256": "3a8617aa1f6982502dd764e64a079f017eb0f726143d9c3244f1d8f89d45ccfe"
+    },
+    {
+      "path": "assets/edition/93.webp",
+      "bytes": 71736,
+      "sha256": "b5d10d8316ae74069d3630f104339ae3f95c6a4dbc53e134e91f7dcab5077b1a"
+    },
+    {
+      "path": "assets/edition/94.webp",
+      "bytes": 139260,
+      "sha256": "149770ba665e7339f42758dd7b7713e3b7e1ad76eebfedf9cd8ab148d6dd727f"
+    },
+    {
+      "path": "assets/edition/95.webp",
+      "bytes": 92592,
+      "sha256": "c12e928750e149f173189c9440a076c3bd8e578f7b8bd99265687e1c9cca1469"
+    },
+    {
+      "path": "assets/edition/96.webp",
+      "bytes": 62086,
+      "sha256": "3710b3992d00503f7bc6ec0297adfd9bd84266a2c2d4a3550f153c5827b5b10b"
+    },
+    {
+      "path": "assets/edition/97.webp",
+      "bytes": 77588,
+      "sha256": "229ad93ae1b37a8b32e76401d9dcd7026437df48c6e2ea53422aadd17b2b3c78"
+    },
+    {
+      "path": "assets/edition/98.webp",
+      "bytes": 159780,
+      "sha256": "ac10d275f133134535e6f6721a4425a62d8b31be08765342d61b5375500d2956"
+    },
+    {
+      "path": "assets/edition/99.webp",
+      "bytes": 105322,
+      "sha256": "b4c05abcad05bd2e01d37b2d96d28bb64c7b2bebad9b525567100e3d36469cee"
+    },
+    {
+      "path": "assets/eukrates-fragment.webp",
+      "bytes": 111436,
+      "sha256": "da294f6fbdc81d5a8ef79bf52c9b987354b29cdc1d133f95b7403c376471f927"
+    },
+    {
+      "path": "assets/fig06_1908.webp",
+      "bytes": 919560,
+      "sha256": "f67ad68e3197b13c29f9d79e42b681c3f46753c3bf5c85969a3e37fe29ea017e"
+    },
+    {
+      "path": "assets/fig53_complex.webp",
+      "bytes": 219488,
+      "sha256": "6d9fd454d6629d03cfb898aa8f86be423b7dabe92d0c047fa72d90feca876f94"
+    },
+    {
+      "path": "assets/fonts/Gentium-OFL.txt",
+      "bytes": 4507,
+      "sha256": "c309a440be606e283ccacc746662d714b9c5b5a7a0a10dd2514b90206b55ddfe"
+    },
+    {
+      "path": "assets/fonts/GentiumBookPlus-Regular.ttf",
+      "bytes": 818952,
+      "sha256": "fe7b64eeacc430fcf46836a6f0dfe00d2c5a15483ed36692a2a185cb23ec2a5c"
+    },
+    {
+      "path": "assets/fonts/IBMPlex-OFL.txt",
+      "bytes": 4456,
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansCondensed-Regular.ttf",
+      "bytes": 111236,
+      "sha256": "e7437c072eef2ef592ae6f2beb0000446287385907abb57ac1cf07bcbaa2aa33"
+    },
+    {
+      "path": "assets/foundation-state.webp",
+      "bytes": 107142,
+      "sha256": "36bd8326e23e9daf4bfa365b719d64b0b69efac258b5fad150bb29888b6631aa"
+    },
+    {
+      "path": "assets/hadrian-base.webp",
+      "bytes": 55408,
+      "sha256": "c4873648be696bea2b2eab4c4454c1a121f246f0e439112a9a644370e090138e"
+    },
+    {
+      "path": "assets/hall-architraves.webp",
+      "bytes": 26072,
+      "sha256": "90637f5e862846cc80ee46dd92989040ac54a1219a8044d483edb87fe463c513"
+    },
+    {
+      "path": "assets/hall-cornice-photos.webp",
+      "bytes": 96916,
+      "sha256": "260ae7261a8a00f3d65b24f6daf959969935589672b78858dbbf2cd1b9f2eceb"
+    },
+    {
+      "path": "assets/hall-cornice-sections.webp",
+      "bytes": 48310,
+      "sha256": "3b78c547921c8a83c6e17c5f35297fe9afabfca94dc9ce306a4e52c41d025a90"
+    },
+    {
+      "path": "assets/hall-inscription-left.webp",
+      "bytes": 165498,
+      "sha256": "a6f2d81105b844d289f7a538aad447d8ddaa46257750a06552370e8d71147b77"
+    },
+    {
+      "path": "assets/hall-inscription-right.webp",
+      "bytes": 145914,
+      "sha256": "f07d1d3fafb50c434f7b9074e6c118e6ada1bda38ef8c66ef459568ae41bba0c"
+    },
+    {
+      "path": "assets/hall-ionic-fragments.webp",
+      "bytes": 62118,
+      "sha256": "df6ba63d96a3683a455ac7995d766edd90df152a96a7bc342f462eb9de108a09"
+    },
+    {
+      "path": "assets/hippostratos-stele.webp",
+      "bytes": 388552,
+      "sha256": "6f57569e04ab066162b17a38e97b1937742821a1ca1ee2351b4d5e4ae6641dfd"
+    },
+    {
+      "path": "assets/lichas-base.webp",
+      "bytes": 19342,
+      "sha256": "c084ae006ed1e8c9d29fe3370452d4e9195a660af27b7ef50b734160e3137f79"
+    },
+    {
+      "path": "assets/materials/clay-colour.jpg",
+      "bytes": 76778,
+      "sha256": "bcc26be1d1397d45fe32fdb12ed3beb3e7dafa915188d47620fa7d20d20bc4f4"
+    },
+    {
+      "path": "assets/materials/clay-normal.jpg",
+      "bytes": 359340,
+      "sha256": "39ca617b5db903255d77fba5fbcbe63649a122519d9c54b3e6c11fb870cf362b"
+    },
+    {
+      "path": "assets/materials/limestone-colour.jpg",
+      "bytes": 54734,
+      "sha256": "8b1202e73b3836841479a242d275066057b15d2303e44bdc3c9ec512d0392141"
+    },
+    {
+      "path": "assets/materials/limestone-normal.jpg",
+      "bytes": 208967,
+      "sha256": "8c8512be0297cad792e8437ef86ec65a4c1cc49acd4e6500f392fe027d87a6af"
+    },
+    {
+      "path": "assets/materials/marble-colour.jpg",
+      "bytes": 172956,
+      "sha256": "2466bbe1ef7839e68fd794bfa5bf77b867074fddbae9695a1cda00005607a8f3"
+    },
+    {
+      "path": "assets/materials/marble-normal.jpg",
+      "bytes": 762940,
+      "sha256": "00bba0ac9f1c85fbafaba331983e260b72715111346a1f007eeab38f1f1fd22c"
+    },
+    {
+      "path": "assets/materials/timber-colour.jpg",
+      "bytes": 94526,
+      "sha256": "4b1d224fc15886272a9be9ea52b37074260f2a5e30036fbbe1a9bb88bb757129"
+    },
+    {
+      "path": "assets/materials/timber-normal.jpg",
+      "bytes": 274223,
+      "sha256": "052f3e8be5db8f4042f2c772027c01c8b647e7c3f737f46023158e77316aaae3"
+    },
+    {
+      "path": "assets/monument-garlands.webp",
+      "bytes": 131386,
+      "sha256": "ad68cc05f8758aff30b2b31ff34b2212322c634b9f1225bd0e5471a41b1341b3"
+    },
+    {
+      "path": "assets/monument-mouldings.webp",
+      "bytes": 197774,
+      "sha256": "60949ae0785aae1d82d9f74b8ea16ba6fd376cd0f31f675b497992e2c52a2b59"
+    },
+    {
+      "path": "assets/museum_propylon_Carole_Raddato.webp",
+      "bytes": 104678,
+      "sha256": "fb89ce1b440d6e4ac876aa64f60e73824badc599140753cce3b820ab94c80ead"
+    },
+    {
+      "path": "assets/myous-arbitration-stele.webp",
+      "bytes": 388436,
+      "sha256": "abd12e84a96dc2aa23ecd67d88834b4f46615375b3426ed8abbe830aed43111b"
+    },
+    {
+      "path": "assets/pl01_state.webp",
+      "bytes": 1001212,
+      "sha256": "e2fead62deb946ccf06bb72a43d62bab598cce92e5e650e0aa2492c45a49e83d"
+    },
+    {
+      "path": "assets/pl04_restored.webp",
+      "bytes": 784484,
+      "sha256": "6d362517bb703c7b86f68029a9556f26f59285841d64100f50f180bb0bc7dacc"
+    },
+    {
+      "path": "assets/pl05_section.webp",
+      "bytes": 279982,
+      "sha256": "ab0ce2bcfe69e771e3046a3dd789ebeeb62bf9242fcf614bc668476cee8ea1c7"
+    },
+    {
+      "path": "assets/pl14_perspective.webp",
+      "bytes": 602804,
+      "sha256": "5c54d2d7f4b448d632b3d0e0822008d8398f2fe8fc6918615e28d9901c382f4b"
+    },
+    {
+      "path": "assets/plan_registered.webp",
+      "bytes": 262058,
+      "sha256": "ad86e95fe991076656a37d61ecd48fb774a07c94ab8b80dc5e388e544c5da032"
+    },
+    {
+      "path": "assets/propylon-antas.webp",
+      "bytes": 27308,
+      "sha256": "8dee7fed6c69d898a4c8245b63f7d6cd8f6bbef7963d562a90321478418f21de"
+    },
+    {
+      "path": "assets/propylon-architrave-profile.webp",
+      "bytes": 89928,
+      "sha256": "5fd069838a1d8b190696995a6a797585ebbfa72710a8305326b065029161598e"
+    },
+    {
+      "path": "assets/propylon-arms.webp",
+      "bytes": 350292,
+      "sha256": "f820fef3ef097068af727ace96a5bea3af7daa0a7de34cb67bc345e268ea0b94"
+    },
+    {
+      "path": "assets/propylon-capitals.webp",
+      "bytes": 296890,
+      "sha256": "304d3c4c189131c4adac1e19c181e80beb70c61a625920982fa70819dd4e173b"
+    },
+    {
+      "path": "assets/propylon-inscription-blocks.webp",
+      "bytes": 141160,
+      "sha256": "9bfd8492bca6247a6ecc519fdee782121f419e9effad8c5ca520b6c02f80e7cd"
+    },
+    {
+      "path": "assets/propylon-plan-detail.webp",
+      "bytes": 102174,
+      "sha256": "513de800014ab70b7ea524fdba1d8c9016c6f357472957e34f0ecec895266492"
+    },
+    {
+      "path": "assets/seat-profile.webp",
+      "bytes": 45662,
+      "sha256": "cf413ea177a4cbae955457fb7d0a8dad2a592f180d4603d0e16a0fa073d17f5b"
+    },
+    {
+      "path": "assets/seat-row-section.webp",
+      "bytes": 19526,
+      "sha256": "32b3440e16984664d7f8c89f13e6630627fcc3ab1d15606d8c8fd07e64048d37"
+    },
+    {
+      "path": "assets/site_2025_ColumnBoi.webp",
+      "bytes": 766816,
+      "sha256": "ce6b4716d059abde70a08d18aff505d3fb7f830f282979433c4e9a36ec3c93ed"
+    },
+    {
+      "path": "assets/wall-shield.webp",
+      "bytes": 42034,
+      "sha256": "41971f3878484e24613762229be9b3888472937c49d58c29d8237391c8a3f9ce"
+    },
+    {
+      "path": "context.js",
+      "bytes": 1759,
+      "sha256": "d05699591f3e252c54f64b78cb9644ff7893e08ee923cac546481553d3173186"
+    },
+    {
+      "path": "data/context-hamburg.js",
+      "bytes": 454792,
+      "sha256": "9fe4ec170f8b927c5b8ddc6277b483d04ee26be4dff10707c8536a7b52a48ee4"
+    },
+    {
+      "path": "data/context-inscriptions.js",
+      "bytes": 20979,
+      "sha256": "4788ec161bf4d01efb16356489c63bd171302ad79cce25de3935dd83b8e976d3"
+    },
+    {
+      "path": "data/elements.csv",
+      "bytes": 10385,
+      "sha256": "be16dccf05ccab23dec45b025a1008d98bf6de5d45948aacfb38a0b1990251fc"
+    },
+    {
+      "path": "data/inscriptions.js",
+      "bytes": 11650,
+      "sha256": "f4d4850d3f66a5120bb383aee41cabd7bfdbb8d048ebfe3f9845e6dcfa2e3fb6"
+    },
+    {
+      "path": "data/model-data.js",
+      "bytes": 59500,
+      "sha256": "bfd4442631baa0d82cd9ae6c9053df3c6456f2592261ab8d65073cd3c77240ed"
+    },
+    {
+      "path": "data/model.json",
+      "bytes": 59478,
+      "sha256": "6839661491fdaf9ff0ac84dcad737416cf251be4b519e5c533e6343a1756080b"
+    },
+    {
+      "path": "data/parameters.csv",
+      "bytes": 4079,
+      "sha256": "add3d0822cc70303f701a0a1abc17d583d6050fa26406a2300a9e61a680029dc"
+    },
+    {
+      "path": "data/readings.js",
+      "bytes": 9156,
+      "sha256": "37e48b2380d88c8c8c9f90bf16f402c15f1c6409466cb2bd010f6b23b585646e"
+    },
+    {
+      "path": "engraving.js",
+      "bytes": 5886,
+      "sha256": "fc8be20620a5236590063e00b588746884e5c74d19d5f18549d0fd527b43a014"
+    },
+    {
+      "path": "geometry.js",
+      "bytes": 42548,
+      "sha256": "f5275941281fd8cad3688567278b4f0268d9113546f4e291083e6b745a8effba"
+    },
+    {
+      "path": "index.html",
+      "bytes": 9120,
+      "sha256": "7b7e201a320e1fabcf15438634178aff0886ca69aeedda59a55f3d4e68243950"
+    },
+    {
+      "path": "light.js",
+      "bytes": 2507,
+      "sha256": "f2586fc83721c7bd400c69cf50550a81cbaef37abe64073e9a68e5f5f335c47e"
+    },
+    {
+      "path": "materials.js",
+      "bytes": 3240,
+      "sha256": "657d9bc60caceb397fefbe81a40a15d1d6d235ed00fa74d11409c34297411c3b"
+    },
+    {
+      "path": "style.css",
+      "bytes": 22663,
+      "sha256": "fa93da62cfaa088760fa2f4492127de1a8c94a9be2b7de8770ebd5caf3883f27"
+    },
+    {
+      "path": "vendor/BufferGeometryUtils.js",
+      "bytes": 31768,
+      "sha256": "c25b7930e570e9ec56173cd3b866ec8d2e10016630db3937efb439daf1cedbf6"
+    },
+    {
+      "path": "vendor/GLTFExporter.js",
+      "bytes": 79654,
+      "sha256": "3937e0a2c05c4d16a1fa020d7fbc3d91e43eb54b6a75440f6ed6b13393200778"
+    },
+    {
+      "path": "vendor/OrbitControls.js",
+      "bytes": 32134,
+      "sha256": "80efaadea4f8a636a65fb0bd08bfef62f3d93a0bb94e2e7500f23176c5c07f4e"
+    },
+    {
+      "path": "vendor/THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+    },
+    {
+      "path": "vendor/TextureUtils.js",
+      "bytes": 2420,
+      "sha256": "d9a427b2255891ac9f2bfa9c10e1eb2305abe79aaafb831583fc4a410307151c"
+    },
+    {
+      "path": "vendor/three.module.min.js",
+      "bytes": 687458,
+      "sha256": "f7cee3c7533449a1505cc12cb5128b89e3d4fd3d7ea62b05f9f5464a217472ee"
+    },
+    {
+      "path": "walk.js",
+      "bytes": 6291,
+      "sha256": "15aa108f31a3fa75b188c827a8df11d3193cd6ae55459f078167b452edff6d47"
+    }
+  ]
+}
